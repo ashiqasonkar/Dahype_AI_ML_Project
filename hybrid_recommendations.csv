@@ -1,0 +1,11 @@
+movieId,title,genres,hybrid_score
+380,True Lies (1994),Action|Adventure|Comedy|Romance|Thriller,0.8726479459531362
+1580,Men in Black (a.k.a. MIB) (1997),Action|Comedy|Sci-Fi,0.8
+1036,Die Hard (1988),Action|Crime|Thriller,0.7949009543004555
+1527,"Fifth Element, The (1997)",Action|Adventure|Comedy|Sci-Fi,0.7291545546047613
+589,Terminator 2: Judgment Day (1991),Action|Sci-Fi,0.710101608422396
+1198,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure,0.7069519680937013
+858,"Godfather, The (1972)",Crime|Drama,0.7014069732556985
+2918,Ferris Bueller's Day Off (1986),Comedy,0.6649603267996533
+1391,Mars Attacks! (1996),Action|Comedy|Sci-Fi,0.6597593661698661
+2115,Indiana Jones and the Temple of Doom (1984),Action|Adventure|Fantasy,0.6584452445350361
